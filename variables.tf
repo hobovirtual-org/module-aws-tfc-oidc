@@ -1,4 +1,4 @@
-# module-aws-tfc-oidc/variables.tf
+# module-tfc-oidc-aws/variables.tf
 
 variable "tfc_organization_name" {
   type        = string

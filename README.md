@@ -1,4 +1,4 @@
-# module-tfc-oidc
+# module-tfc-oidc-aws
 
 **Terraform module that creates an IAM role for HCP Terraform dynamic credentials on AWS.** Eliminates static AWS credentials from HCP Terraform workspaces — each run receives a short-lived token via OIDC, scoped to a single workspace.
 
@@ -11,7 +11,7 @@
 
 | What | Detail |
 |---|---|
-| Registry source | `app.terraform.io/crenaud-org/tfc-oidc/aws` |
+| Registry source | `app.terraform.io/crenaud-org/tfc-oidc-aws/aws` |
 | Version constraint | `~> 1.0` |
 | Provider | `hashicorp/aws ~> 6.0` |
 | Creates | `aws_iam_role`, `aws_iam_role_policy_attachment` (one per policy) |
@@ -71,7 +71,7 @@ provider "aws" {
 # workspace-my-app-dev.tf
 
 module "my-app-dev-aws-auth" {
-  source  = "app.terraform.io/crenaud-org/tfc-oidc/aws"
+  source  = "app.terraform.io/crenaud-org/tfc-oidc-aws/aws"
   version = "~> 1.0"
 
   tfc_organization_name = "crenaud-org"

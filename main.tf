@@ -1,4 +1,4 @@
-# module-aws-tfc-oidc/main.tf
+# module-tfc-oidc-aws/main.tf
 #
 # Creates a per-workspace IAM role that HCP Terraform can assume via OIDC.
 # The trust policy is scoped to a single workspace + run phase — no wildcard on

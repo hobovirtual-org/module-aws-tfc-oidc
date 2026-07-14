@@ -1,4 +1,4 @@
-# module-aws-tfc-oidc/outputs.tf
+# module-tfc-oidc-aws/outputs.tf
 
 output "role_arn" {
   description = "ARN of the IAM role HCP Terraform will assume. Pass this as TFC_AWS_RUN_ROLE_ARN in the workspace variable set."
