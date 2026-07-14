@@ -1,4 +1,4 @@
-# module-tfc-oidc-aws
+# module-tfc-oidc
 
 **Terraform module that creates an IAM role for HCP Terraform dynamic credentials on AWS.** Eliminates static AWS credentials from HCP Terraform workspaces — each run receives a short-lived token via OIDC, scoped to a single workspace.
 
